@@ -1,0 +1,1 @@
+{"name": "BIF Big Data - Lab 05", "image": "ghcr.io/linkhack/bif-big-data-devcontainer:2026.1", "updateContentCommand": "python3 -m pip install -r requirements.txt"}
